@@ -1,0 +1,14 @@
+<div class="glass-panel enquiry-component">
+    <span class="section-kicker">GET STARTED</span>
+    <h2>Send your <span>enquiry.</span></h2>
+    <form class="glass-form" method="post" action="{{ url_for('contact') }}">
+        <div class="form-grid">
+            <div><label>Full Name *</label><input name="full_name" required placeholder="Enter your name"></div>
+            <div><label>Mobile Number *</label><input name="phone" required type="tel" placeholder="Enter your number"></div>
+            <div><label>Email Address *</label><input name="email" required type="email" placeholder="Enter your email"></div>
+            <div><label>Interested Service *</label><select name="interest" required><option value="" selected disabled>Select a service</option><option>University Admissions</option><option>Career Counselling</option><option>Scholarships</option><option>Test Preparation</option><option>Visa Guidance</option><option>Financial Planning</option></select></div>
+            <div class="full"><label>Message</label><textarea name="message" rows="4" placeholder="Write your message"></textarea></div>
+        </div>
+        <button class="btn-glass btn-glass-primary" type="submit">Submit Enquiry <i class="bi bi-arrow-up-right"></i></button>
+    </form>
+</div>

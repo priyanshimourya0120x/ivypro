@@ -1,0 +1,1314 @@
+
+/* =========================================
+   IVYPRO ABOUT PAGE - MAIN THEME
+========================================= */
+
+.ivy-about {
+    --ivy-red: #ed5145;
+    --ivy-red-dark: #d83c32;
+    --ivy-yellow: #ffd65a;
+    --ivy-cream: #fff9ed;
+    --ivy-text: #272d3a;
+    --ivy-muted: #707784;
+    --ivy-border: #eee5d8;
+
+    color: var(--ivy-text);
+    background: #fff;
+    overflow: hidden;
+    font-family: inherit;
+}
+
+.ivy-about *,
+.ivy-about *::before,
+.ivy-about *::after {
+    box-sizing: border-box;
+}
+
+.ivy-container {
+    width: min(1160px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.ivy-section {
+    padding: 105px 0;
+}
+
+.ivy-about img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ivy-about a {
+    text-decoration: none;
+}
+
+.ivy-section-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--ivy-red);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.ivy-section-tag::before {
+    content: "";
+    width: 23px;
+    height: 3px;
+    border-radius: 10px;
+    background: var(--ivy-yellow);
+}
+
+.ivy-about h2 {
+    margin: 18px 0;
+    font-size: clamp(34px, 4.3vw, 53px);
+    line-height: 1.14;
+    letter-spacing: -1.8px;
+    font-weight: 800;
+}
+
+.ivy-about h2 span {
+    color: var(--ivy-red);
+}
+
+.ivy-about p {
+    color: var(--ivy-muted);
+    line-height: 1.85;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.ivy-btn {
+    min-height: 52px;
+    padding: 0 23px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 750;
+    transition: .3s ease;
+}
+
+.ivy-btn span {
+    font-size: 19px;
+    transition: transform .3s ease;
+}
+
+.ivy-btn:hover span {
+    transform: translate(4px, -3px);
+}
+
+.ivy-btn-red {
+    color: white;
+    background: var(--ivy-red);
+    box-shadow: 0 9px 22px rgba(237, 81, 69, .19);
+}
+
+.ivy-btn-red:hover {
+    background: var(--ivy-red-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 13px 28px rgba(237, 81, 69, .25);
+}
+
+.ivy-btn-light {
+    color: var(--ivy-text);
+    background: white;
+    border: 1px solid var(--ivy-border);
+}
+
+.ivy-btn-light:hover {
+    border-color: var(--ivy-yellow);
+    transform: translateY(-3px);
+}
+
+.ivy-btn-white {
+    background: white;
+    color: var(--ivy-red);
+}
+
+.ivy-btn-white:hover {
+    background: var(--ivy-yellow);
+    color: var(--ivy-text);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.ivy-hero {
+    position: relative;
+    padding: 83px 0 65px;
+    background:
+        radial-gradient(circle at 85% 15%, rgba(255, 214, 90, .19), transparent 28%),
+        linear-gradient(120deg, #fffdf9 0%, #fff8ec 100%);
+}
+
+.ivy-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr .95fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.ivy-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #77716a;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.eyebrow-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--ivy-red);
+    box-shadow: 0 0 0 5px rgba(237, 81, 69, .10);
+}
+
+.ivy-hero h1 {
+    margin: 23px 0;
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 850;
+    line-height: 1.04;
+    letter-spacing: -3.8px;
+}
+
+.ivy-hero h1 span,
+.ivy-hero h1 strong {
+    display: block;
+}
+
+.ivy-hero h1 span {
+    color: var(--ivy-red);
+}
+
+.ivy-hero h1 strong {
+    color: #303646;
+}
+
+.ivy-hero-content > p {
+    max-width: 510px;
+    margin: 0 0 27px;
+    font-size: 16px;
+}
+
+.ivy-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.call-icon {
+    font-size: 17px;
+}
+
+.ivy-hero-note {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 27px;
+    color: #737783;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.note-star {
+    color: #e5a900;
+    font-size: 20px;
+}
+
+.ivy-hero-visual {
+    position: relative;
+    min-height: 470px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ivy-hero-yellow-shape {
+    position: absolute;
+    width: 390px;
+    height: 390px;
+    border-radius: 48% 52% 61% 39% / 44% 42% 58% 56%;
+    background: linear-gradient(145deg, #ffe99d, #ffd45b);
+    transform: rotate(-10deg);
+}
+
+.ivy-hero-main-image {
+    position: relative;
+    z-index: 1;
+    width: 77%;
+    height: 395px;
+    overflow: hidden;
+    border-radius: 47% 47% 22px 22px;
+    border: 9px solid white;
+    box-shadow: 0 25px 65px rgba(68, 52, 28, .13);
+    transform: rotate(2deg);
+}
+
+.ivy-image-small {
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    bottom: 30px;
+    width: 142px;
+    height: 150px;
+    border: 7px solid white;
+    border-radius: 20px 20px 45px 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,.13);
+    transform: rotate(-7deg);
+}
+
+.ivy-floating-card {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 14px 17px;
+    border: 1px solid rgba(255,255,255,.85);
+    border-radius: 15px;
+    background: rgba(255,255,255,.94);
+    box-shadow: 0 12px 35px rgba(0,0,0,.10);
+    backdrop-filter: blur(12px);
+    animation: ivyFloat 4s ease-in-out infinite;
+}
+
+.ivy-floating-top {
+    top: 55px;
+    right: -8px;
+}
+
+.ivy-floating-bottom {
+    right: -14px;
+    bottom: 65px;
+    animation-delay: 1s;
+}
+
+.floating-icon {
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #fff0c4;
+    color: #c58a00;
+    font-size: 19px;
+}
+
+.ivy-floating-card strong,
+.ivy-floating-card small {
+    display: block;
+}
+
+.ivy-floating-card strong {
+    font-size: 12px;
+}
+
+.ivy-floating-card small {
+    margin-top: 4px;
+    color: var(--ivy-muted);
+    font-size: 10px;
+}
+
+.ivy-hero-spark {
+    position: absolute;
+    color: var(--ivy-red);
+}
+
+.spark-one {
+    top: 25px;
+    left: 40px;
+    font-size: 34px;
+}
+
+.spark-two {
+    bottom: 25px;
+    right: 40px;
+    font-size: 27px;
+    color: #e5a900;
+}
+
+.ivy-hero-bottom {
+    width: min(1160px, calc(100% - 48px));
+    margin: 38px auto 0;
+    padding-top: 17px;
+    border-top: 1px solid #eadfcd;
+    display: flex;
+    justify-content: space-between;
+    color: #928b7f;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   OUR STORY
+========================================= */
+
+.ivy-story-grid {
+    display: grid;
+    grid-template-columns: .95fr 1fr;
+    gap: 95px;
+    align-items: center;
+}
+
+.ivy-story-visual {
+    position: relative;
+    padding: 0 25px 25px 0;
+}
+
+.ivy-story-image {
+    position: relative;
+    z-index: 1;
+    height: 470px;
+    overflow: hidden;
+    border-radius: 24px 24px 110px 24px;
+    box-shadow: 0 20px 55px rgba(35, 38, 50, .12);
+}
+
+.ivy-story-image img {
+    transition: transform .7s ease;
+}
+
+.ivy-story-image:hover img {
+    transform: scale(1.06);
+}
+
+.ivy-story-image-accent {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 75%;
+    height: 75%;
+    border: 3px solid var(--ivy-yellow);
+    border-radius: 24px 24px 100px 24px;
+}
+
+.ivy-story-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 48px;
+    left: -28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.12);
+}
+
+.ivy-story-caption > span {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    background: #fff0c3;
+    border-radius: 12px;
+    color: #bf8700;
+    font-size: 21px;
+}
+
+.ivy-story-caption strong,
+.ivy-story-caption small {
+    display: block;
+}
+
+.ivy-story-caption strong {
+    font-size: 12px;
+}
+
+.ivy-story-caption small {
+    margin-top: 4px;
+    font-size: 10px;
+    color: var(--ivy-muted);
+}
+
+.ivy-story-number {
+    position: absolute;
+    right: 5px;
+    top: -32px;
+    z-index: 2;
+    font-size: 65px;
+    font-weight: 900;
+    color: rgba(237,81,69,.14);
+}
+
+.ivy-story-content h2 {
+    max-width: 520px;
+}
+
+.ivy-story-content p {
+    margin: 15px 0;
+}
+
+.ivy-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+    color: var(--ivy-red);
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.ivy-text-link span {
+    font-size: 20px;
+    transition: transform .3s ease;
+}
+
+.ivy-text-link:hover span {
+    transform: translateX(6px);
+}
+
+
+/* =========================================
+   BRAND MESSAGE
+========================================= */
+
+.ivy-message {
+    padding: 42px 0;
+    background: var(--ivy-yellow);
+}
+
+.ivy-message-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.ivy-message p {
+    margin: 0;
+    text-align: center;
+    color: #37312a;
+    font-size: clamp(20px, 3vw, 31px);
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.ivy-message p span {
+    color: var(--ivy-red-dark);
+}
+
+.ivy-message-star {
+    color: var(--ivy-red);
+    font-size: 32px;
+}
+
+
+/* =========================================
+   WHY IVYPRO CARDS
+========================================= */
+
+.ivy-why {
+    background: #fffdf9;
+}
+
+.ivy-heading-center {
+    max-width: 690px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.ivy-heading-center .ivy-section-tag {
+    justify-content: center;
+}
+
+.ivy-heading-center h2 {
+    margin-top: 18px;
+}
+
+.ivy-heading-center p {
+    max-width: 590px;
+    margin: 0 auto;
+}
+
+.ivy-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.ivy-feature-card {
+    position: relative;
+    min-height: 285px;
+    padding: 29px;
+    overflow: hidden;
+    border: 1px solid transparent;
+    border-radius: 22px;
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.ivy-feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(30, 30, 40, .10);
+}
+
+.feature-yellow {
+    background: #fff4d7;
+    border-color: #f7e6b9;
+}
+
+.feature-pink {
+    background: #fff0ed;
+    border-color: #f5dfda;
+}
+
+.feature-blue {
+    background: #edf5ff;
+    border-color: #dce9f8;
+}
+
+.ivy-feature-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ivy-feature-icon {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: white;
+    color: var(--ivy-red);
+    font-size: 26px;
+    box-shadow: 0 7px 20px rgba(0,0,0,.05);
+}
+
+.ivy-feature-number {
+    color: rgba(40,40,40,.28);
+    font-weight: 900;
+    font-size: 15px;
+}
+
+.ivy-feature-card h3 {
+    margin: 27px 0 10px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.ivy-feature-card p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.ivy-feature-bottom {
+    display: block;
+    margin-top: 23px;
+    color: #8d8276;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.4px;
+}
+
+
+/* =========================================
+   MISSION AND VISION
+========================================= */
+
+.ivy-purpose {
+    background: linear-gradient(135deg, #fff9ed, #fff);
+}
+
+.ivy-purpose-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 45px;
+    margin-bottom: 40px;
+}
+
+.ivy-purpose-heading h2 {
+    max-width: 540px;
+    margin-bottom: 0;
+}
+
+.ivy-purpose-heading > p {
+    max-width: 390px;
+    margin-bottom: 8px;
+}
+
+.ivy-purpose-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.ivy-purpose-card {
+    position: relative;
+    min-height: 300px;
+    padding: 36px;
+    overflow: hidden;
+    border-radius: 23px;
+}
+
+.ivy-mission {
+    background: #292f3e;
+    color: white;
+}
+
+.ivy-vision {
+    background: #ffedbd;
+    color: #30313a;
+}
+
+.ivy-purpose-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: rgba(255,255,255,.15);
+    font-size: 24px;
+}
+
+.ivy-vision .ivy-purpose-icon {
+    background: white;
+    color: var(--ivy-red);
+}
+
+.ivy-purpose-card > span {
+    display: block;
+    margin-top: 23px;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    font-weight: 800;
+    opacity: .75;
+}
+
+.ivy-purpose-card h3 {
+    position: relative;
+    z-index: 1;
+    margin: 12px 0;
+    font-size: 28px;
+    letter-spacing: -.7px;
+}
+
+.ivy-purpose-card p {
+    position: relative;
+    z-index: 1;
+    max-width: 440px;
+    margin: 0;
+    font-size: 13px;
+}
+
+.ivy-mission p {
+    color: #d3d6df;
+}
+
+.ivy-vision p {
+    color: #69635a;
+}
+
+.ivy-purpose-decoration {
+    position: absolute;
+    right: 8px;
+    bottom: -65px;
+    font-size: 210px;
+    line-height: 1;
+    font-weight: 900;
+    opacity: .055;
+}
+
+
+/* =========================================
+   JOURNEY
+========================================= */
+
+.ivy-journey {
+    background: white;
+}
+
+.ivy-journey-grid {
+    display: grid;
+    grid-template-columns: 1fr 35px 1fr 35px 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.ivy-journey-item {
+    padding: 28px 22px;
+    text-align: center;
+    border: 1px solid var(--ivy-border);
+    border-radius: 20px;
+    background: #fffdf9;
+    transition: .3s ease;
+}
+
+.ivy-journey-item:hover {
+    transform: translateY(-7px);
+    border-color: #f3c95a;
+    box-shadow: 0 15px 35px rgba(0,0,0,.06);
+}
+
+.journey-icon {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 17px;
+    border-radius: 21px;
+    background: #fff0c4;
+    color: var(--ivy-red);
+    font-size: 27px;
+}
+
+.ivy-journey-item:nth-of-type(3) .journey-icon {
+    background: #ffebe8;
+}
+
+.ivy-journey-item:nth-of-type(5) .journey-icon {
+    background: #eaf2ff;
+}
+
+.ivy-journey-item > span {
+    color: var(--ivy-red);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.ivy-journey-item h3 {
+    margin: 8px 0;
+    font-size: 22px;
+}
+
+.ivy-journey-item p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.ivy-journey-connector {
+    color: #e7b83c;
+    font-size: 26px;
+    text-align: center;
+}
+
+
+/* =========================================
+   CAREERS
+========================================= */
+
+.ivy-careers {
+    background: #fff8ed;
+}
+
+.ivy-careers-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.ivy-careers-image {
+    position: relative;
+    height: 430px;
+    border-radius: 25px 100px 25px 25px;
+    overflow: hidden;
+}
+
+.ivy-careers-image img {
+    transition: transform .6s ease;
+}
+
+.ivy-careers-image:hover img {
+    transform: scale(1.06);
+}
+
+.ivy-careers-image-label {
+    position: absolute;
+    bottom: 22px;
+    left: 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 19px;
+    background: white;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 800;
+    box-shadow: 0 8px 25px rgba(0,0,0,.10);
+}
+
+.ivy-careers-image-label span {
+    color: var(--ivy-red);
+    font-size: 20px;
+}
+
+.ivy-careers-content h2 {
+    font-size: clamp(34px, 4vw, 48px);
+}
+
+.ivy-careers-content p {
+    margin: 14px 0;
+}
+
+.ivy-careers-content .ivy-btn {
+    margin-top: 15px;
+}
+
+.ivy-careers-note {
+    display: block;
+    margin-top: 16px;
+    color: #858078;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.ivy-final-cta {
+    position: relative;
+    padding: 85px 0;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    background:
+        radial-gradient(circle at 10% 90%, rgba(255,214,90,.18), transparent 30%),
+        radial-gradient(circle at 90% 10%, rgba(255,255,255,.12), transparent 28%),
+        linear-gradient(125deg, #df463d, #f16a4e);
+}
+
+.ivy-final-inner {
+    position: relative;
+    z-index: 1;
+}
+
+.ivy-final-tag {
+    color: #ffe9b1;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.ivy-final-cta h2 {
+    max-width: 780px;
+    margin: 20px auto;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.15;
+    letter-spacing: -1.7px;
+}
+
+.ivy-final-cta h2 span {
+    display: block;
+    color: #ffe18a;
+}
+
+.ivy-final-cta p {
+    max-width: 560px;
+    margin: 0 auto 27px;
+    color: rgba(255,255,255,.85);
+}
+
+.ivy-final-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 23px;
+}
+
+.ivy-final-link {
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.ivy-final-slogan {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.25);
+    color: rgba(255,255,255,.8);
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 900;
+}
+
+.ivy-final-slogan span {
+    padding: 0 8px;
+    color: #ffe18a;
+}
+
+.ivy-final-decoration {
+    position: absolute;
+    top: -80px;
+    right: 5%;
+    color: rgba(255,255,255,.13);
+    font-size: 180px;
+    animation: ivySpin 25s linear infinite;
+}
+
+
+/* =========================================
+   REVEAL ANIMATIONS
+========================================= */
+
+.ivy-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .75s ease, transform .75s ease;
+}
+
+.ivy-reveal.ivy-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes ivyFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes ivySpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .ivy-hero-grid {
+        gap: 25px;
+    }
+
+    .ivy-hero h1 {
+        font-size: 59px;
+    }
+
+    .ivy-hero-visual {
+        min-height: 410px;
+    }
+
+    .ivy-hero-yellow-shape {
+        width: 330px;
+        height: 330px;
+    }
+
+    .ivy-hero-main-image {
+        height: 350px;
+    }
+
+    .ivy-story-grid {
+        gap: 55px;
+    }
+
+    .ivy-story-image {
+        height: 420px;
+    }
+
+    .ivy-careers-grid {
+        gap: 45px;
+    }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .ivy-container {
+        width: min(100% - 36px, 560px);
+    }
+
+    .ivy-section {
+        padding: 72px 0;
+    }
+
+    .ivy-hero {
+        padding: 65px 0 38px;
+    }
+
+    .ivy-hero-grid,
+    .ivy-story-grid,
+    .ivy-purpose-grid,
+    .ivy-careers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ivy-hero-grid {
+        gap: 35px;
+    }
+
+    .ivy-hero h1 {
+        font-size: clamp(47px, 10vw, 65px);
+        letter-spacing: -2.8px;
+    }
+
+    .ivy-hero-content > p {
+        font-size: 14px;
+    }
+
+    .ivy-hero-visual {
+        min-height: 390px;
+        margin: 0 10px;
+    }
+
+    .ivy-hero-yellow-shape {
+        width: 310px;
+        height: 310px;
+    }
+
+    .ivy-hero-main-image {
+        width: 75%;
+        height: 335px;
+    }
+
+    .ivy-floating-top {
+        top: 28px;
+        right: -5px;
+    }
+
+    .ivy-floating-bottom {
+        right: -7px;
+        bottom: 30px;
+    }
+
+    .ivy-image-small {
+        width: 110px;
+        height: 120px;
+    }
+
+    .ivy-hero-bottom {
+        width: calc(100% - 36px);
+        font-size: 8px;
+    }
+
+    .ivy-story-grid {
+        gap: 48px;
+    }
+
+    .ivy-story-visual {
+        max-width: 500px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .ivy-story-image {
+        height: 380px;
+    }
+
+    .ivy-story-caption {
+        left: -5px;
+    }
+
+    .ivy-message {
+        padding: 30px 0;
+    }
+
+    .ivy-message-star {
+        font-size: 20px;
+    }
+
+    .ivy-feature-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .ivy-feature-card {
+        min-height: auto;
+    }
+
+    .ivy-purpose-heading {
+        display: block;
+    }
+
+    .ivy-purpose-heading > p {
+        margin-top: 18px;
+    }
+
+    .ivy-purpose-card {
+        min-height: 275px;
+        padding: 28px;
+    }
+
+    .ivy-journey-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .ivy-journey-connector {
+        transform: rotate(90deg);
+        font-size: 20px;
+    }
+
+    .ivy-journey-item {
+        padding: 24px;
+    }
+
+    .ivy-careers-grid {
+        gap: 38px;
+    }
+
+    .ivy-careers-image {
+        height: 350px;
+    }
+
+    .ivy-final-cta {
+        padding: 70px 0;
+    }
+
+    .ivy-final-decoration {
+        right: -15px;
+        top: -45px;
+        font-size: 120px;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .ivy-container {
+        width: calc(100% - 30px);
+    }
+
+    .ivy-section {
+        padding: 60px 0;
+    }
+
+    .ivy-hero {
+        padding-top: 48px;
+    }
+
+    .ivy-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.2px;
+    }
+
+    .ivy-hero h1 {
+        font-size: 45px;
+    }
+
+    .ivy-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .ivy-btn {
+        width: 100%;
+    }
+
+    .ivy-hero-visual {
+        min-height: 330px;
+    }
+
+    .ivy-hero-yellow-shape {
+        width: 265px;
+        height: 265px;
+    }
+
+    .ivy-hero-main-image {
+        height: 290px;
+    }
+
+    .ivy-floating-card {
+        padding: 10px;
+        gap: 7px;
+    }
+
+    .ivy-floating-card strong {
+        font-size: 10px;
+    }
+
+    .ivy-floating-card small {
+        font-size: 9px;
+    }
+
+    .floating-icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .ivy-story-image {
+        height: 310px;
+    }
+
+    .ivy-story-caption {
+        bottom: 35px;
+        padding: 10px;
+    }
+
+    .ivy-story-number {
+        font-size: 48px;
+    }
+
+    .ivy-about h2 {
+        font-size: 34px;
+        letter-spacing: -1px;
+    }
+
+    .ivy-message p {
+        font-size: 18px;
+    }
+
+    .ivy-purpose-card h3 {
+        font-size: 24px;
+    }
+
+    .ivy-careers-image {
+        height: 290px;
+    }
+
+    .ivy-final-actions {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .ivy-final-slogan {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .ivy-about *,
+    .ivy-about *::before,
+    .ivy-about *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}

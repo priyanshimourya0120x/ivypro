@@ -1,0 +1,248 @@
+
+/* IVYPRO - COMMON INFORMATION PAGES */
+
+.info-page {
+    --info-red: #e94e42;
+    --info-yellow: #ffc943;
+    --info-dark: #292d35;
+    --info-text: #68717b;
+    --info-cream: #fffaf2;
+    color: var(--info-dark);
+    padding-bottom: 70px;
+}
+
+.info-container {
+    width: min(1100px, 90%);
+    margin: auto;
+}
+
+.info-hero {
+    padding: 75px 0;
+    background: var(--info-cream);
+    text-align: center;
+}
+
+.info-tag {
+    color: var(--info-red);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.info-hero h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.15;
+    margin: 15px 0;
+    color: var(--info-dark);
+}
+
+.info-hero h1 span,
+.info-content h2 span {
+    color: var(--info-red);
+}
+
+.info-hero p {
+    max-width: 650px;
+    margin: auto;
+    color: var(--info-text);
+    line-height: 1.8;
+}
+
+.info-content {
+    padding: 55px 0;
+}
+
+.info-content h2 {
+    font-size: 25px;
+    margin: 30px 0 12px;
+    color: var(--info-dark);
+}
+
+.info-content h3 {
+    font-size: 18px;
+    margin: 22px 0 10px;
+}
+
+.info-content p,
+.info-content li {
+    color: var(--info-text);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.info-content ul {
+    padding-left: 22px;
+}
+
+.info-card {
+    background: white;
+    border: 1px solid #eee8df;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.035);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.info-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border-radius: 7px;
+    background: var(--info-red);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    border: 0;
+    cursor: pointer;
+}
+
+.info-btn:hover {
+    background: #d83d32;
+    color: white;
+}
+
+.info-form {
+    display: grid;
+    gap: 15px;
+}
+
+.info-form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.info-form input,
+.info-form textarea,
+.info-form select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #e8e2d9;
+    border-radius: 7px;
+    font: inherit;
+    font-size: 13px;
+    background: #fff;
+    color: var(--info-dark);
+    outline: none;
+}
+
+.info-form input:focus,
+.info-form textarea:focus,
+.info-form select:focus {
+    border-color: var(--info-red);
+}
+
+.info-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.info-contact-layout {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.info-contact-detail {
+    padding: 17px 0;
+    border-bottom: 1px solid #eee8df;
+}
+
+.info-contact-detail strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.info-contact-detail a {
+    color: var(--info-red);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.info-faq-item {
+    border: 1px solid #eee8df;
+    border-radius: 9px;
+    margin-bottom: 12px;
+    background: white;
+    overflow: hidden;
+}
+
+.info-faq-question {
+    width: 100%;
+    padding: 19px;
+    border: 0;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    text-align: left;
+    font-weight: 750;
+    color: var(--info-dark);
+    cursor: pointer;
+}
+
+.info-faq-answer {
+    display: none;
+    padding: 0 19px 18px;
+    color: var(--info-text);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.info-faq-item.active .info-faq-answer {
+    display: block;
+}
+
+.info-faq-question span:last-child {
+    color: var(--info-red);
+    font-size: 20px;
+}
+
+.info-event-card {
+    overflow: hidden;
+}
+
+.info-event-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.info-event-card h3 {
+    margin-bottom: 8px;
+}
+
+.info-highlight {
+    background: #fff5df;
+    border-left: 4px solid var(--info-yellow);
+    padding: 17px 20px;
+    border-radius: 5px;
+    color: #62543b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+@media(max-width: 768px) {
+    .info-hero {
+        padding: 55px 0;
+    }
+
+    .info-grid,
+    .info-contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .info-content {
+        padding: 35px 0;
+    }
+}

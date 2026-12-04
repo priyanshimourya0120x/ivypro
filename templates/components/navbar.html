@@ -1,0 +1,38 @@
+<header class="site-header" id="siteHeader">
+    <div class="container">
+        <nav class="ivy-navbar">
+            <a href="{{ url_for('home') }}" class="brand-logo" aria-label="IvyPro Education home">
+                <img src="{{ url_for('static', filename='images/logo/ivy-pro-logo-transparent.png') }}" alt="IvyPro Education logo">
+            </a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+            <div class="nav-panel" id="navPanel">
+                <ul class="nav-menu">
+                    <li><a class="nav-link" href="{{ url_for('home') }}">Home</a></li>
+                    <li><a class="nav-link" href="{{ url_for('about') }}">About</a></li>
+                    <li><a class="nav-link" href="{{ url_for('programs') }}">Programs</a></li>
+                    <li class="nav-dropdown">
+                        <button class="nav-link nav-dropdown-toggle" type="button">Services <i class="bi bi-chevron-down"></i></button>
+                        <div class="nav-dropdown-menu">
+                            <a href="{{ url_for('services') }}"><i class="bi bi-grid"></i> All Services</a>
+                            <a href="{{ url_for('admission') }}"><i class="bi bi-mortarboard"></i> Admissions</a>
+                            <a href="{{ url_for('career_counselling') }}"><i class="bi bi-compass"></i> Career Counselling</a>
+                            <a href="{{ url_for('test_preparation') }}"><i class="bi bi-journal-check"></i> Test Preparation</a>
+                            <a href="{{ url_for('financial_plan') }}"><i class="bi bi-wallet2"></i> Financial Planning</a>
+                            <a href="{{ url_for('visa_guidance') }}"><i class="bi bi-airplane"></i> Visa Guidance</a>
+                            <a href="{{ url_for('summer_programs') }}"><i class="bi bi-sun"></i> Summer Programs</a>
+                        </div>
+                    </li>
+                    <li><a class="nav-link scholarship-nav" href="{{ url_for('scholarships') }}"><i class="bi bi-award"></i> Scholarships</a></li>
+                    <li class="nav-dropdown">
+                        <button class="nav-link nav-dropdown-toggle" type="button">Insights &amp; Events <i class="bi bi-chevron-down"></i></button>
+                        <div class="nav-dropdown-menu">
+                            <a href="{{ url_for('blog') }}"><i class="bi bi-lightbulb"></i> Insights</a>
+                            <a href="{{ url_for('events') }}"><i class="bi bi-calendar-event"></i> Events</a>
+                        </div>
+                    </li>
+                </ul>
+                <a href="{{ url_for('contact') }}" class="nav-cta">Free Consultation <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+        </nav>
+    </div>
+</header>

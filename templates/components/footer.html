@@ -1,0 +1,25 @@
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-card">
+            <div class="footer-grid">
+                <div>
+                    <img class="footer-logo" src="{{ url_for('static', filename='images/logo/ivy-pro-logo-transparent.png') }}" alt="IvyPro Education">
+                    <p>Designing careers through personalised education guidance, admissions, scholarships, test preparation and global study support.</p>
+                    <div class="footer-socials">
+                        <a href="https://wa.me/919250923361" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                        <a href="mailto:info@ivypro.in" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                        <a href="{{ url_for('contact') }}" aria-label="Enquiry"><i class="bi bi-chat-dots"></i></a>
+                    </div>
+                </div>
+                <div><h3>Explore</h3><ul>
+                    <li><a href="{{ url_for('home') }}">Home</a></li><li><a href="{{ url_for('about') }}">About</a></li><li><a href="{{ url_for('programs') }}">Programs</a></li><li><a href="{{ url_for('scholarships') }}">Scholarships</a></li><li><a href="{{ url_for('blog') }}">Insights</a></li><li><a href="{{ url_for('events') }}">Events</a></li>
+                </ul></div>
+                <div><h3>Services</h3><ul>
+                    <li><a href="{{ url_for('admission') }}">Admissions</a></li><li><a href="{{ url_for('career_counselling') }}">Career Counselling</a></li><li><a href="{{ url_for('test_preparation') }}">Test Preparation</a></li><li><a href="{{ url_for('financial_plan') }}">Financial Planning</a></li><li><a href="{{ url_for('visa_guidance') }}">Visa Guidance</a></li><li><a href="{{ url_for('summer_programs') }}">Summer Programs</a></li>
+                </ul></div>
+                <div><h3>Talk to IvyPro</h3><p class="footer-contact-copy">Call details are kept as WhatsApp-first enquiries so students can share their requirement before a direct call.</p><a class="footer-wa" href="https://wa.me/919250923361?text=Hello%20IvyPro%2C%20I%20want%20to%20discuss%20my%20study%20plans." target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Start WhatsApp Enquiry</a><a href="mailto:info@ivypro.in"><i class="bi bi-envelope"></i> info@ivypro.in</a></div>
+            </div>
+            <div class="footer-bottom"><span>© {{ current_year }} IvyPro Education. All Rights Reserved.</span><div><a href="{{ url_for('privacy_policy') }}">Privacy</a><a href="{{ url_for('terms') }}">Terms</a><a href="{{ url_for('refund_policy') }}">Refund Policy</a></div></div>
+        </div>
+    </div>
+</footer>

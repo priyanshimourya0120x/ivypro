@@ -1,0 +1,27 @@
+{% set hero_alt = hero_alt|default([
+    'IvyPro Education students',
+    'International university campus',
+    'Students preparing for their future'
+]) %}
+
+<section class="page-hero">
+    <div class="container page-hero-grid">
+        <div class="page-hero-copy">
+            {% if eyebrow %}<span class="eyebrow"><i class="bi bi-stars"></i>{{ eyebrow }}</span>{% endif %}
+            <h1>{{ title|safe }}</h1>
+            <p>{{ description }}</p>
+            <div class="hero-actions">
+                <a class="btn btn-ivy" href="{{ primary_url|default(url_for('contact')) }}">{{ primary_text|default('Get Free Consultation') }} <i class="bi bi-arrow-up-right"></i></a>
+                {% if secondary_url %}<a class="btn btn-ghost" href="{{ secondary_url }}">{{ secondary_text|default('Explore') }} <i class="bi bi-arrow-down-right"></i></a>{% endif %}
+            </div>
+            {% if chips %}<div class="hero-chips">{% for chip in chips %}<span>{{ chip }}</span>{% endfor %}</div>{% endif %}
+        </div>
+        <div class="hero-collage {{ collage_class|default('') }}">
+            <div class="hero-shape hero-shape-a"><img src="{{ url_for('static', filename=hero_images[0]) }}" alt="{{ hero_alt[0]|default('IvyPro education') }}"></div>
+            <div class="hero-shape hero-shape-b"><img src="{{ url_for('static', filename=hero_images[1]) }}" alt="{{ hero_alt[1]|default('IvyPro education') }}"></div>
+            <div class="hero-shape hero-shape-c"><img src="{{ url_for('static', filename=hero_images[2]) }}" alt="{{ hero_alt[2]|default('IvyPro education') }}"></div>
+            {% if hero_images|length > 3 %}<div class="hero-shape hero-shape-d"><img src="{{ url_for('static', filename=hero_images[3]) }}" alt="{{ hero_alt[3]|default('IvyPro education') }}"></div>{% endif %}
+            <div class="floating-3d-card"><span>IVY PRO</span><strong>Build your future</strong><small>One smart step at a time</small></div>
+        </div>
+    </div>
+</section>

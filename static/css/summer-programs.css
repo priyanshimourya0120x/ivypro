@@ -1,0 +1,894 @@
+/* =========================================
+   IVYPRO SUMMER PROGRAMS PAGE
+========================================= */
+
+.summer-page {
+    --summer-red: #e84b42;
+    --summer-yellow: #ffc928;
+    --summer-dark: #292929;
+    --summer-muted: #696969;
+    --summer-light: #fffaf1;
+    --summer-white: #ffffff;
+
+    color: var(--summer-dark);
+    overflow: hidden;
+    font-family: inherit;
+}
+
+.summer-page * {
+    box-sizing: border-box;
+}
+
+.summer-container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.summer-page a {
+    text-decoration: none;
+}
+
+
+/* HERO */
+
+.summer-hero {
+    background:
+        radial-gradient(circle at 85% 20%, #fff0bd 0, transparent 30%),
+        linear-gradient(120deg, #fffaf0, #fff4e7);
+    padding: 85px 0 95px;
+    position: relative;
+}
+
+.summer-hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.summer-eyebrow,
+.summer-section-label {
+    display: inline-block;
+    color: var(--summer-red);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.summer-hero h1 {
+    font-size: clamp(42px, 5.5vw, 68px);
+    line-height: 1.08;
+    letter-spacing: -2.5px;
+    margin: 0 0 22px;
+    font-weight: 850;
+}
+
+.summer-hero h1 span,
+.summer-intro h2 span,
+.summer-section-heading h2 span,
+.summer-benefits h2 span,
+.summer-faq-intro h2 span {
+    color: var(--summer-red);
+}
+
+.summer-hero-content > p {
+    color: var(--summer-muted);
+    font-size: 16px;
+    line-height: 1.85;
+    max-width: 540px;
+    margin-bottom: 30px;
+}
+
+.summer-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.summer-btn {
+    min-height: 50px;
+    padding: 14px 23px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 750;
+    transition: .3s ease;
+}
+
+.summer-btn-primary {
+    background: var(--summer-red);
+    color: white;
+    box-shadow: 0 9px 20px rgba(232, 75, 66, .18);
+}
+
+.summer-btn-primary:hover {
+    background: #cf3932;
+    transform: translateY(-3px);
+    color: white;
+}
+
+.summer-btn-outline {
+    color: var(--summer-dark);
+    border: 1px solid #ded5c7;
+    background: rgba(255, 255, 255, .7);
+}
+
+.summer-btn-outline:hover {
+    border-color: var(--summer-red);
+    color: var(--summer-red);
+    transform: translateY(-3px);
+}
+
+.summer-hero-note {
+    margin-top: 28px;
+    color: #777;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.summer-note-icon {
+    color: #e9a900;
+    font-size: 20px;
+}
+
+.summer-hero-visual {
+    position: relative;
+    padding: 15px 20px 25px;
+}
+
+.summer-image-main {
+    height: 440px;
+    border-radius: 150px 150px 18px 18px;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 22px 55px rgba(80, 55, 20, .15);
+}
+
+.summer-image-main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.summer-yellow-shape {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    background: var(--summer-yellow);
+    border-radius: 50%;
+    right: -25px;
+    bottom: -5px;
+    z-index: 0;
+}
+
+.summer-floating-card {
+    position: absolute;
+    z-index: 2;
+    background: white;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .11);
+    border-radius: 12px;
+    padding: 14px 17px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.summer-float-top {
+    top: 55px;
+    left: -35px;
+}
+
+.summer-float-bottom {
+    bottom: 55px;
+    right: -20px;
+}
+
+.summer-float-icon {
+    width: 42px;
+    height: 42px;
+    background: #fff3cf;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+}
+
+.summer-floating-card strong,
+.summer-floating-card small {
+    display: block;
+}
+
+.summer-floating-card strong {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.summer-floating-card small {
+    color: #888;
+    font-size: 10px;
+}
+
+
+/* INTRO */
+
+.summer-intro {
+    padding: 85px 0;
+    background: white;
+}
+
+.summer-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.summer-intro h2,
+.summer-section-heading h2,
+.summer-benefits h2,
+.summer-faq-intro h2 {
+    font-size: clamp(30px, 3.5vw, 43px);
+    line-height: 1.2;
+    letter-spacing: -1.3px;
+    margin: 0;
+    font-weight: 800;
+}
+
+.summer-intro-text p {
+    color: var(--summer-muted);
+    line-height: 1.9;
+    font-size: 15px;
+    margin: 0 0 15px;
+}
+
+
+/* PROGRAM CARDS */
+
+.summer-programs-section {
+    padding: 90px 0;
+    background: #fffaf2;
+}
+
+.summer-section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 48px;
+}
+
+.summer-section-heading > p {
+    color: var(--summer-muted);
+    line-height: 1.8;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.summer-program-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.summer-program-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    border: 1px solid #f0e9de;
+    transition: .35s ease;
+}
+
+.summer-program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(60, 40, 20, .09);
+}
+
+.summer-card-image {
+    height: 190px;
+    position: relative;
+    overflow: hidden;
+    background: #f4eee4;
+}
+
+.summer-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.summer-program-card:hover .summer-card-image img {
+    transform: scale(1.07);
+}
+
+.summer-card-number {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    background: var(--summer-yellow);
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.summer-card-content {
+    padding: 22px 19px 23px;
+}
+
+.summer-card-tag {
+    font-size: 9px;
+    color: var(--summer-red);
+    font-weight: 850;
+    letter-spacing: 1px;
+}
+
+.summer-card-content h3 {
+    font-size: 19px;
+    margin: 12px 0 10px;
+    line-height: 1.3;
+}
+
+.summer-card-content p {
+    font-size: 12px;
+    color: var(--summer-muted);
+    line-height: 1.8;
+    min-height: 88px;
+    margin-bottom: 18px;
+}
+
+.summer-card-link {
+    color: var(--summer-red);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.summer-card-link span {
+    margin-left: 5px;
+    transition: .2s;
+}
+
+.summer-card-link:hover span {
+    margin-left: 10px;
+}
+
+
+/* BENEFITS */
+
+.summer-benefits {
+    padding: 100px 0;
+    background: white;
+}
+
+.summer-benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.summer-benefits-content > p {
+    color: var(--summer-muted);
+    line-height: 1.8;
+    font-size: 14px;
+    margin: 19px 0 28px;
+}
+
+.summer-benefit-list {
+    display: grid;
+    gap: 21px;
+}
+
+.summer-benefit-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.summer-benefit-check {
+    width: 29px;
+    height: 29px;
+    flex: 0 0 29px;
+    background: #fff1cb;
+    color: #b47c00;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-weight: 900;
+}
+
+.summer-benefit-item h4 {
+    font-size: 15px;
+    margin: 2px 0 5px;
+}
+
+.summer-benefit-item p {
+    color: var(--summer-muted);
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.summer-benefits-visual {
+    position: relative;
+    padding: 0 15px 25px 0;
+}
+
+.summer-benefits-visual > img {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+}
+
+.summer-benefit-sticker {
+    position: absolute;
+    right: -10px;
+    bottom: 0;
+    background: var(--summer-yellow);
+    border-radius: 12px;
+    padding: 20px 25px;
+    transform: rotate(-4deg);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .1);
+}
+
+.summer-benefit-sticker span {
+    display: block;
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.summer-benefit-sticker strong {
+    display: block;
+    font-size: 15px;
+}
+
+
+/* PROCESS */
+
+.summer-process {
+    background: #fff8ed;
+    padding: 90px 0;
+}
+
+.summer-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.summer-process-card {
+    position: relative;
+    background: white;
+    border: 1px solid #f0e8dd;
+    border-radius: 13px;
+    padding: 30px 26px;
+    text-align: center;
+    transition: .3s ease;
+}
+
+.summer-process-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(50, 30, 10, .07);
+}
+
+.summer-process-number {
+    position: absolute;
+    right: 19px;
+    top: 16px;
+    color: #e7e0d6;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.summer-process-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    margin: 0 auto 19px;
+    display: grid;
+    place-items: center;
+    background: #fff1cf;
+    font-size: 28px;
+}
+
+.summer-process-card h3 {
+    font-size: 18px;
+    margin: 0 0 11px;
+}
+
+.summer-process-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--summer-muted);
+    margin: 0;
+}
+
+
+/* FAQ */
+
+.summer-faq {
+    padding: 100px 0;
+    background: white;
+}
+
+.summer-faq-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 75px;
+    align-items: start;
+}
+
+.summer-faq-intro > p {
+    color: var(--summer-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 20px 0 25px;
+}
+
+.summer-faq-list {
+    border-top: 1px solid #eee6dc;
+}
+
+.summer-faq-item {
+    border-bottom: 1px solid #eee6dc;
+}
+
+.summer-faq-question {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    padding: 21px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    gap: 15px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 750;
+    color: var(--summer-dark);
+    cursor: pointer;
+}
+
+.summer-faq-question span {
+    width: 27px;
+    height: 27px;
+    flex: 0 0 27px;
+    border-radius: 50%;
+    background: #fff1d1;
+    color: var(--summer-red);
+    display: grid;
+    place-items: center;
+    font-size: 19px;
+    transition: .3s;
+}
+
+.summer-faq-item.active .summer-faq-question span {
+    background: var(--summer-red);
+    color: white;
+    transform: rotate(45deg);
+}
+
+.summer-faq-answer {
+    display: none;
+    padding: 0 35px 18px 0;
+}
+
+.summer-faq-item.active .summer-faq-answer {
+    display: block;
+    animation: summerFaqOpen .3s ease;
+}
+
+.summer-faq-answer p {
+    font-size: 13px;
+    color: var(--summer-muted);
+    line-height: 1.8;
+    margin: 0;
+}
+
+@keyframes summerFaqOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* CTA */
+
+.summer-cta {
+    padding: 65px 0;
+    background: linear-gradient(110deg, #df443c, #ef6551);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.summer-cta::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    right: -80px;
+    top: -130px;
+    border: 45px solid rgba(255, 255, 255, .09);
+    border-radius: 50%;
+}
+
+.summer-cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    position: relative;
+    z-index: 1;
+}
+
+.summer-cta-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    color: #ffe6a5;
+}
+
+.summer-cta h2 {
+    font-size: clamp(27px, 3.5vw, 39px);
+    line-height: 1.2;
+    max-width: 650px;
+    margin: 12px 0;
+}
+
+.summer-cta h2 span {
+    color: #ffdc72;
+}
+
+.summer-cta p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, .85);
+    line-height: 1.7;
+    margin: 0;
+}
+
+.summer-cta-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11px;
+    min-width: 215px;
+}
+
+.summer-btn-white {
+    background: white;
+    color: var(--summer-red);
+}
+
+.summer-btn-white:hover {
+    background: var(--summer-yellow);
+    color: #292929;
+    transform: translateY(-3px);
+}
+
+.summer-cta-phone,
+.summer-cta-website {
+    color: white;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.summer-cta-phone:hover,
+.summer-cta-website:hover {
+    color: #ffe18a;
+}
+
+
+/* REVEAL ANIMATION */
+
+.summer-page .summer-reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .65s ease, transform .65s ease;
+}
+
+.summer-page .summer-reveal.summer-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* RESPONSIVE: TABLET */
+
+@media (max-width: 1024px) {
+    .summer-hero-grid {
+        gap: 30px;
+    }
+
+    .summer-image-main {
+        height: 390px;
+    }
+
+    .summer-program-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .summer-card-content p {
+        min-height: auto;
+    }
+
+    .summer-intro-grid,
+    .summer-benefits-grid,
+    .summer-faq-grid {
+        gap: 40px;
+    }
+}
+
+
+/* RESPONSIVE: MOBILE */
+
+@media (max-width: 768px) {
+    .summer-container {
+        width: min(100% - 34px, 560px);
+    }
+
+    .summer-hero {
+        padding: 60px 0 70px;
+    }
+
+    .summer-hero-grid,
+    .summer-intro-grid,
+    .summer-benefits-grid,
+    .summer-faq-grid {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .summer-hero h1 {
+        font-size: 47px;
+        letter-spacing: -1.8px;
+    }
+
+    .summer-hero-visual {
+        padding: 10px 10px 25px;
+        margin: 0 8px;
+    }
+
+    .summer-image-main {
+        height: 350px;
+        border-radius: 110px 110px 15px 15px;
+    }
+
+    .summer-float-top {
+        left: -8px;
+        top: 35px;
+    }
+
+    .summer-float-bottom {
+        right: -8px;
+        bottom: 40px;
+    }
+
+    .summer-intro,
+    .summer-programs-section,
+    .summer-benefits,
+    .summer-process,
+    .summer-faq {
+        padding: 70px 0;
+    }
+
+    .summer-section-heading {
+        margin-bottom: 35px;
+    }
+
+    .summer-benefits-visual > img {
+        height: 370px;
+    }
+
+    .summer-faq-grid {
+        gap: 30px;
+    }
+
+    .summer-cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .summer-cta {
+        padding: 55px 0;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+    .summer-hero h1 {
+        font-size: 39px;
+    }
+
+    .summer-hero-content > p {
+        font-size: 14px;
+    }
+
+    .summer-hero-buttons {
+        flex-direction: column;
+    }
+
+    .summer-hero-buttons .summer-btn {
+        width: 100%;
+    }
+
+    .summer-image-main {
+        height: 290px;
+    }
+
+    .summer-floating-card {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .summer-floating-card strong {
+        font-size: 10px;
+    }
+
+    .summer-floating-card small {
+        font-size: 9px;
+    }
+
+    .summer-float-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .summer-program-grid,
+    .summer-process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summer-card-image {
+        height: 210px;
+    }
+
+    .summer-intro h2,
+    .summer-section-heading h2,
+    .summer-benefits h2,
+    .summer-faq-intro h2 {
+        font-size: 32px;
+    }
+
+    .summer-benefits-visual > img {
+        height: 300px;
+    }
+
+    .summer-benefit-sticker {
+        right: 0;
+        padding: 15px 18px;
+    }
+
+    .summer-benefit-sticker strong {
+        font-size: 12px;
+    }
+
+    .summer-cta h2 {
+        font-size: 30px;
+    }
+
+    .summer-cta-actions,
+    .summer-cta-actions .summer-btn {
+        width: 100%;
+    }
+}
